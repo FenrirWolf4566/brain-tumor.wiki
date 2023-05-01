@@ -69,3 +69,56 @@ Press [F5] or refresh the page clicking on the browser icon
 ![image](https://user-images.githubusercontent.com/62034725/235456807-c816afa7-db67-4171-9178-dbe59ac7a381.png)
 
 </details>
+
+# Authenticate
+
+<details>
+<summary>See more</summary>
+ 
+## Use your login and password
+For the demo purpose, you can use the 'johndoe' username with the 'bonjour' password.
+
+<img src="https://user-images.githubusercontent.com/62034725/235462169-1c572530-d30c-402a-8f13-9e768a418e9e.gif" alt="auth demo" width="700"> 
+
+## Log out
+Logging out allows you to close the session properly and to delete all the files deposited on the server.
+
+![vg_authdisconnect](https://user-images.githubusercontent.com/62034725/235462779-20962927-af98-4d58-923e-024708259731.gif)
+
+</details>
+
+# /analyzer
+Send your files to an AI to have them analyzed and recover a segmentation image of the detected glioma.
+You need to be authenticated to use this service.
+
+## Four clicks, one analysis
+<details>
+<summary>See more</summary>
+
+Drop your files one by one, paying attention to their type, then wait a few tens of seconds before the analysis is loaded.
+
+<img src="https://user-images.githubusercontent.com/62034725/235463940-61518c25-82d8-4c89-878c-b8307b3f8dde.gif" alt="analysis demo" width="700"> 
+
+</details>
+
+
+## Download the analysis
+
+<details>
+<summary>See more</summary>
+
+The analysis file is only temporary, if you want to use it again, remember to download it.
+
+![image](https://user-images.githubusercontent.com/62034725/235465497-64aa8195-92bb-40bc-a475-495618defdf9.png)
+
+</details>
+
+## Deleting files
+
+<details>
+<summary>See more</summary>
+
+All the files you see in the analyze process are dropped on a server. If you want to remove them from it, click on the top-right button.
+
+![image](https://user-images.githubusercontent.com/62034725/235466051-ca618935-113e-44a7-b2bb-5c7a4f40f859.png)
+</details>
