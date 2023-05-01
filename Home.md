@@ -55,6 +55,16 @@ You can change the file opacity by selecting it, and dragging the slider.
 
 </details>
 
+## Change segmentation colors
+<details>
+<summary>See more</summary>
+
+Click on the circle of your choice, and select the color you prefer.
+
+<img src="https://user-images.githubusercontent.com/62034725/235470155-0ae1a9c5-4046-49e8-a0cb-2f400a5f0e1b.gif" alt="visio demo change seg color" width="700">
+
+</details>
+
 ## Reset the viewer / remove loaded files
 <details>
 <summary>See more</summary>
